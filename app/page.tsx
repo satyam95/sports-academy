@@ -1270,6 +1270,166 @@ export default function Home() {
           </div>
         </section>
       </main>
+      <footer className="py-15">
+        <div className="container mx-auto">
+          <div className="bg-primary p-15 pb-6 rounded-4xl">
+            <div className="pb-14 border-b-1 border-white/40">
+              <div className="flex items-start justify-between">
+                <div className="space-y-4">
+                  <h3 className="max-w-98 text-white text-4xl font-semibold leading-110">
+                    Stay updated with special offers from us!
+                  </h3>
+                  <p className="text-white text-base leading-160 font-dm">
+                    Coaching for every player, at every level, in every stage of
+                    the game.
+                  </p>
+                </div>
+                <div className="w-106 rounded-full bg-white p-2 pl-6 flex items-center justify-between">
+                  <input
+                    placeholder="Enter your email here"
+                    className="text-bases w-full flex-1 leading-160 outline-none placeholder:text-black"
+                  />
+                  <div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="text-white"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="py-14">
+              <div className="flex items-start justify-between">
+                <div className="flex-1 space-y-6">
+                  <div className="space-y-3">
+                    <h2 className="text-white text-5xl leading-110 -tracking-4 font-bold">
+                      BOUNCY
+                    </h2>
+                    <p className="text-white text-base leading-160 font-dm">
+                      Coaching for every player, at every level, in every stage
+                      of the game.
+                    </p>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <div className="w-10 h-10 rounded-full border border-white flex items-center justify-center">
+                      <div className="text-sm text-white leading-160 font-bold">
+                        FB
+                      </div>
+                    </div>
+                    <div className="w-10 h-10 rounded-full border border-white flex items-center justify-center">
+                      <div className="text-sm text-white leading-160 font-bold">
+                        IG
+                      </div>
+                    </div>
+                    <div className="w-10 h-10 rounded-full border border-white flex items-center justify-center">
+                      <div className="text-sm text-white leading-160 font-bold">
+                        YT
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="w-106">
+                  <div className="flex items-start justify-between">
+                    <div className="space-y-4">
+                      <h3 className="text-white text-lg leading-160 font-dm font-bold">
+                        Quick Links
+                      </h3>
+                      <ul className="space-y-2">
+                        <li className="text-white text-base leading-160 font-dm">
+                          Home
+                        </li>
+                        <li className="text-white text-base leading-160 font-dm">
+                          About
+                        </li>
+                        <li className="text-white text-base leading-160 font-dm">
+                          Classes
+                        </li>
+                        <li className="text-white text-base leading-160 font-dm">
+                          Pricing
+                        </li>
+                      </ul>
+                    </div>
+                    <div className="space-y-4">
+                      <h3 className="text-white text-lg leading-160 font-dm font-bold">
+                        Contact
+                      </h3>
+                      <ul className="space-y-2">
+                        <li className="text-white text-base leading-160 font-dm flex items-center gap-2">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="20"
+                            height="20"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="2"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            className="text-white"
+                          >
+                            <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                            <circle cx="12" cy="10" r="3" />
+                          </svg>
+                          123 Main Street, City Center
+                        </li>
+                        <li className="text-white text-base leading-160 font-dm flex items-center gap-2">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="20"
+                            height="20"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="2"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            className="text-white"
+                          >
+                            <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+                          </svg>
+                          (123) 456-7890
+                        </li>
+                        <li className="text-white text-base leading-160 font-dm flex items-center gap-2">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="20"
+                            height="20"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="2"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            className="text-white"
+                          >
+                            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                            <rect x="2" y="4" width="20" height="16" rx="2" />
+                          </svg>
+                          info@bouncy.com
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="border-t-1 border-white/40 pt-6">
+            <div className="text-white text-base text-center leading-160 font-dm">© 2025 Bouncy. All Rights Reserved.</div>
+            </div>
+          </div>
+        </div>
+      </footer>
     </>
   );
 }
