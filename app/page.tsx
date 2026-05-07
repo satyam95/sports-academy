@@ -875,7 +875,8 @@ export default function Home() {
                           Pro Plan
                         </h4>
                         <p className="text-white text-base leading-160 font-dm">
-                          For serious players: unlimited classes, full court access, and a custom program.
+                          For serious players: unlimited classes, full court
+                          access, and a custom program.
                         </p>
                       </div>
                       <div className="flex items-end gap-1">
@@ -968,6 +969,40 @@ export default function Home() {
                       <div className="text-primary text-lg leading-160 font-dm w-full bg-white rounded-full text-center py-4">
                         Join Now
                       </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section className="py-20">
+          <div className="container mx-auto">
+            <div className="py-20 w-full bg-gray-200 rounded-3xl">
+              <div className="space-y-14">
+                <div className="space-y-4">
+                  <h2 className="max-w-228 mx-auto text-center text-white text-8xl font-bold leading-110">TAKE THE FIRST STEP TODAY</h2>
+                  <p className="max-w-176 mx-auto text-center text-white text-base leading-160 font-dm">Train with expert coaches, access world-class courts, and build skills step by step, whether you’re a beginner or aiming for competition.</p>
+                </div>
+                <div className="flex items-center justify-center">
+                  <div className="font-dm text-black leading-160 text-lg flex items-center gap-4 p-2 pl-8 bg-white rounded-full">
+                    Get Started Now
+                    <div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        className="text-white"
+                      >
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                      </svg>
                     </div>
                   </div>
                 </div>
