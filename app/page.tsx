@@ -363,6 +363,61 @@ export default function Home() {
             </div>
           </div>
         </section>
+        <section className="py-20">
+          <div className="container mx-auto">
+            <div className="space-y-14">
+              <div className="flex flex-col items-center gap-4">
+                <div className="flex items-center gap-4">
+                  <div className="bg-primary w-2 h-2 rounded-full" />
+                  <div className="text-black text-base leading-160 font-dm">
+                    Coaches
+                  </div>
+                </div>
+                <h2 className="text-black text-6xl font-bold leading-110">
+                  MEET OUR COACHES
+                </h2>
+              </div>
+              <div className="grid grid-cols-3 gap-10">
+                <div className="mt-14 w-full h-116 rounded-3xl bg-gray-200 p-7 flex flex-col justify-end">
+                  <div className="bg-white rounded-2xl p-5">
+                    <div className="space-y-2">
+                      <h3 className="text-black text-xl font-semibold leading-110">
+                        Coach Mia Harper
+                      </h3>
+                      <p className="text-black-400 font-dm text-base leading-160">
+                        Great with beginners and intermediates.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div className="w-full h-116 rounded-3xl bg-gray-200 p-7 flex flex-col justify-end">
+                  <div className="bg-white rounded-2xl p-5">
+                    <div className="space-y-2">
+                      <h3 className="text-black text-xl font-semibold leading-110">
+                        Coach Daniel Rivera
+                      </h3>
+                      <p className="text-black-400 font-dm text-base leading-160">
+                        Expert in youth and competitive training.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div className="mt-14 w-full h-116 rounded-3xl bg-gray-200 p-7 flex flex-col justify-end">
+                  <div className="bg-white rounded-2xl p-5">
+                    <div className="space-y-2">
+                      <h3 className="text-black text-xl font-semibold leading-110">
+                        Coach Kenji Sato
+                      </h3>
+                      <p className="text-black-400 font-dm text-base leading-160">
+                        Focuses on fitness and smart strategies.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
     </>
   );
