@@ -418,6 +418,182 @@ export default function Home() {
             </div>
           </div>
         </section>
+        <section className="py-20">
+          <div className="container mx-auto">
+            <div className="w-full flex justify-between gap-15">
+              <div className="w-[40%]">
+                <div className="h-full flex flex-col gap-10 justify-between">
+                  <div className="flex flex-col gap-4">
+                    <div className="flex items-center gap-4">
+                      <div className="bg-primary w-2 h-2 rounded-full" />
+                      <div className="text-black text-base leading-160 font-dm">
+                        Classes
+                      </div>
+                    </div>
+                    <h2 className="text-black text-6xl font-bold leading-110">
+                      TRAINING PROGRAMS FOR EVERY PLAYER
+                    </h2>
+                    <p className="text-black-400 leading-160 text-base font-dm">
+                      Flexible programs designed for every age, skill level, and
+                      goal—helping you grow step by step.
+                    </p>
+                  </div>
+                  <div className="w-full h-60 rounded-3xl bg-gray-200"></div>
+                </div>
+              </div>
+              <div className="w-[60%]">
+                <div>
+                  <div className="flex items-center justify-between px-8 py-6">
+                    <h3 className="text-black text-2xl font-semibold leading-110">
+                      Teen Progression
+                    </h3>
+                    <div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        className="text-white"
+                      >
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                      </svg>
+                    </div>
+                  </div>
+                  <div className="bg-primary rounded-3xl">
+                    <div className="space-y-4">
+                      <div className="flex items-center justify-between px-8 py-6">
+                        <h3 className="text-white text-2xl font-semibold leading-110">
+                          Junior Starter
+                        </h3>
+                        <div className="w-10 h-10 bg-white border border-primary rounded-full flex items-center justify-center">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="20"
+                            height="20"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="2"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            className="text-primary"
+                          >
+                            <path d="m5 12 7-7 7 7" />
+                            <path d="M12 19V5" />
+                          </svg>
+                        </div>
+                      </div>
+                      <div className="flex gap-8 px-8 pb-8">
+                        <div className="min-w-68 h-45 rounded-2xl bg-gray-200" />
+                        <div className="flex flex-col justify-between">
+                          <p className="text-white leading-160 text-base font-dm">
+                            Flexible programs designed for every age, skill
+                            level, and goal—helping you grow step by step.
+                          </p>
+                          <div className="grid grid-cols-2 gap-6">
+                            <div className="space-y-2">
+                              <h4 className="text-white leading-160 text-base">
+                                Schedule:
+                              </h4>
+                              <div className="space-y-1">
+                                <p className="text-white leading-160 text-base font-dm">
+                                  Monday & Wednesday
+                                </p>
+                                <p className="text-white leading-160 text-base font-dm">
+                                  4:00 – 5:00 PM
+                                </p>
+                              </div>
+                            </div>
+                            <div className="space-y-2">
+                              <h4 className="text-white leading-160 text-base">
+                                Level:
+                              </h4>
+                              <p className="text-white leading-160 text-base font-dm">
+                                Advanced
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="flex items-center justify-between px-8 py-6">
+                    <h3 className="text-black text-2xl font-semibold leading-110">
+                      Adult Beginner
+                    </h3>
+                    <div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        className="text-white"
+                      >
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                      </svg>
+                    </div>
+                  </div>
+                  <div className="flex items-center justify-between px-8 py-6">
+                    <h3 className="text-black text-2xl font-semibold leading-110">
+                      Private Coaching
+                    </h3>
+                    <div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        className="text-white"
+                      >
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                      </svg>
+                    </div>
+                  </div>
+                  <div className="flex items-center justify-between px-8 py-6">
+                    <h3 className="text-black text-2xl font-semibold leading-110">
+                      Fitness Tennis
+                    </h3>
+                    <div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        className="text-white"
+                      >
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
     </>
   );
