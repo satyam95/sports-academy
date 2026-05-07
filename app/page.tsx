@@ -981,8 +981,14 @@ export default function Home() {
             <div className="py-20 w-full bg-gray-200 rounded-3xl">
               <div className="space-y-14">
                 <div className="space-y-4">
-                  <h2 className="max-w-228 mx-auto text-center text-white text-8xl font-bold leading-110">TAKE THE FIRST STEP TODAY</h2>
-                  <p className="max-w-176 mx-auto text-center text-white text-base leading-160 font-dm">Train with expert coaches, access world-class courts, and build skills step by step, whether you’re a beginner or aiming for competition.</p>
+                  <h2 className="max-w-228 mx-auto text-center text-white text-8xl font-bold leading-110">
+                    TAKE THE FIRST STEP TODAY
+                  </h2>
+                  <p className="max-w-176 mx-auto text-center text-white text-base leading-160 font-dm">
+                    Train with expert coaches, access world-class courts, and
+                    build skills step by step, whether you’re a beginner or
+                    aiming for competition.
+                  </p>
                 </div>
                 <div className="flex items-center justify-center">
                   <div className="font-dm text-black leading-160 text-lg flex items-center gap-4 p-2 pl-8 bg-white rounded-full">
@@ -1004,6 +1010,259 @@ export default function Home() {
                         <path d="m12 5 7 7-7 7" />
                       </svg>
                     </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section className="py-20">
+          <div className="container mx-auto">
+            <div className="space-y-14">
+              <div className="flex items-end gap-16">
+                <div className="w-1/2">
+                  <div className="space-y-4">
+                    <div className="flex items-center gap-4">
+                      <div className="bg-primary w-2 h-2 rounded-full" />
+                      <div className="text-black text-base leading-160 font-dm">
+                        Testimonial
+                      </div>
+                    </div>
+                    <h2 className="text-black text-6xl font-bold leading-110">
+                      WHAT PLAYERS SAY
+                    </h2>
+                  </div>
+                </div>
+                <div className="w-1/2">
+                  <p className="text-right text-black-400 text-base leading-160 font-dm">
+                    See how bouncy helps players build skills and confidence.
+                  </p>
+                </div>
+              </div>
+              <div className="flex items-end justify-between gap-14">
+                <div className="flex-1">
+                  <div className="grid grid-cols-3 gap-6">
+                    <div className="bg-primary-400 rounded-2xl py-8 px-6">
+                      <div className="space-y-20">
+                        <div className="flex items-start justify-between">
+                          <Image
+                            src="/quotes.png"
+                            alt="quotes icon"
+                            width={54}
+                            height={40}
+                          />
+                          <div className="flex items-center gap-1">
+                            <Image
+                              src="/star.png"
+                              alt="star icon"
+                              width={18}
+                              height={17}
+                            />
+                            <Image
+                              src="/star.png"
+                              alt="star icon"
+                              width={18}
+                              height={17}
+                            />
+                            <Image
+                              src="/star.png"
+                              alt="star icon"
+                              width={18}
+                              height={17}
+                            />
+                            <Image
+                              src="/star.png"
+                              alt="star icon"
+                              width={18}
+                              height={17}
+                            />
+                            <Image
+                              src="/star.png"
+                              alt="star icon"
+                              width={18}
+                              height={17}
+                            />
+                          </div>
+                        </div>
+                        <div className="space-y-14">
+                          <p className="text-black text-base leading-160 font-dm">
+                            Bouncy made me fall in love with tennis! The coaches
+                            are patient and motivating, and the classes are
+                            always fun.
+                          </p>
+                          <div className="flex items-center gap-4">
+                            <div className="h-12 w-12 rounded-full bg-gray-200"></div>
+                            <div className="space-y-0">
+                              <h4 className="text-black text-base leading-160">
+                                James Grant
+                              </h4>
+                              <p className="text-black text-sm leading-160 font-dm">
+                                College Student
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="bg-primary-400 rounded-2xl py-8 px-6">
+                      <div className="space-y-20">
+                        <div className="flex items-start justify-between">
+                          <Image
+                            src="/quotes.png"
+                            alt="quotes icon"
+                            width={54}
+                            height={40}
+                          />
+                          <div className="flex items-center gap-1">
+                            <Image
+                              src="/star.png"
+                              alt="star icon"
+                              width={18}
+                              height={17}
+                            />
+                            <Image
+                              src="/star.png"
+                              alt="star icon"
+                              width={18}
+                              height={17}
+                            />
+                            <Image
+                              src="/star.png"
+                              alt="star icon"
+                              width={18}
+                              height={17}
+                            />
+                            <Image
+                              src="/star.png"
+                              alt="star icon"
+                              width={18}
+                              height={17}
+                            />
+                            <Image
+                              src="/star.png"
+                              alt="star icon"
+                              width={18}
+                              height={17}
+                            />
+                          </div>
+                        </div>
+                        <div className="space-y-14">
+                          <p className="text-black text-base leading-160 font-dm">
+                            The perfect place to start and grow. I improved my
+                            technique and also made great friends on the court.
+                          </p>
+                          <div className="flex items-center gap-4">
+                            <div className="h-12 w-12 rounded-full bg-gray-200"></div>
+                            <div className="space-y-0">
+                              <h4 className="text-black text-base leading-160">
+                                Kale Maison
+                              </h4>
+                              <p className="text-black text-sm leading-160 font-dm">
+                                Marketing Profesional
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="bg-primary-400 rounded-2xl py-8 px-6">
+                      <div className="space-y-20">
+                        <div className="flex items-start justify-between">
+                          <Image
+                            src="/quotes.png"
+                            alt="quotes icon"
+                            width={54}
+                            height={40}
+                          />
+                          <div className="flex items-center gap-1">
+                            <Image
+                              src="/star.png"
+                              alt="star icon"
+                              width={18}
+                              height={17}
+                            />
+                            <Image
+                              src="/star.png"
+                              alt="star icon"
+                              width={18}
+                              height={17}
+                            />
+                            <Image
+                              src="/star.png"
+                              alt="star icon"
+                              width={18}
+                              height={17}
+                            />
+                            <Image
+                              src="/star.png"
+                              alt="star icon"
+                              width={18}
+                              height={17}
+                            />
+                            <Image
+                              src="/star.png"
+                              alt="star icon"
+                              width={18}
+                              height={17}
+                            />
+                          </div>
+                        </div>
+                        <div className="space-y-14">
+                          <p className="text-black text-base leading-160 font-dm">
+                            Their private coaching program boosted my
+                            confidence. I even joined my first tournament last
+                            year thanks to Bouncy.
+                          </p>
+                          <div className="flex items-center gap-4">
+                            <div className="h-12 w-12 rounded-full bg-gray-200"></div>
+                            <div className="space-y-0">
+                              <h4 className="text-black text-base leading-160">
+                                Vera Winsley
+                              </h4>
+                              <p className="text-black text-sm leading-160 font-dm">
+                                Software Engineer
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex items-center justify-between gap-4">
+                  <div className="w-14 h-14 border border-primary rounded-full flex items-center justify-center">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="28"
+                      height="28"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="text-primary"
+                    >
+                      <path d="m12 19-7-7 7-7" />
+                      <path d="M19 12H5" />
+                    </svg>
+                  </div>
+                  <div className="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="28"
+                      height="28"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="text-white"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
                   </div>
                 </div>
               </div>
