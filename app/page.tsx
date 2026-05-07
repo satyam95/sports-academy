@@ -1425,7 +1425,9 @@ export default function Home() {
               </div>
             </div>
             <div className="border-t-1 border-white/40 pt-6">
-            <div className="text-white text-base text-center leading-160 font-dm">© 2025 Bouncy. All Rights Reserved.</div>
+              <div className="text-white text-base text-center leading-160 font-dm">
+                © 2025 Bouncy. All Rights Reserved.
+              </div>
             </div>
           </div>
         </div>
