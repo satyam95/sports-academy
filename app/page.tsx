@@ -7,7 +7,7 @@ export default function Home() {
         <div className="container mx-auto">
           <div className="flex items-center justify-between py-4">
             <div className="text-black-500 text-2xl leading-110 -tracking-4 font-bold">
-              Bouncy
+              Tennova
             </div>
             <nav>
               <ul className="flex items-center gap-14">
@@ -35,11 +35,18 @@ export default function Home() {
         <section className="pt-10 pb-20">
           <div className="container mx-auto">
             <div className="space-y-14">
-              <h1 className="max-w-4xl mx-auto text-black-500 text-8xl leading-110 font-bold text-center">
-                ACE YOUR GAME WITH BOUNCY
+              <h1 className="max-w-4xl mx-auto text-black-500 uppercase text-8xl leading-110 font-bold text-center">
+                ACE YOUR GAME WITH Tennova
               </h1>
-              <div className="bg-gray-200 w-full pt-32 pb-8 px-8 rounded-3xl">
-                <div className="space-y-20">
+              <div className="relative w-full pt-32 pb-8 px-8 rounded-3xl overflow-hidden">
+                <Image
+                  src="/images/hero.jpg"
+                  alt="Hero Background"
+                  fill
+                  priority
+                  className="object-cover"
+                />
+                <div className="relative z-10 space-y-20">
                   <h2 className="text-white uppercase text-8xl leading-110 font-bold text-center">
                     Game Starts Here
                   </h2>
@@ -102,7 +109,15 @@ export default function Home() {
               <div className="flex items-start gap-21">
                 <div className="w-1/2">
                   <div className="grid grid-cols-2 gap-10">
-                    <div className="bg-gray-200 w-full rounded-3xl h-110"></div>
+                    <div className="relative w-full rounded-3xl h-110 overflow-hidden">
+                      <Image
+                        src="/images/why_large.jpg"
+                        alt="Hero Background"
+                        fill
+                        priority
+                        className="object-cover"
+                      />
+                    </div>
                     <div className="flex flex-col gap-10 h-full">
                       <div className="bg-primary rounded-3xl p-8">
                         <div className="space-y-2">
@@ -114,7 +129,15 @@ export default function Home() {
                           </p>
                         </div>
                       </div>
-                      <div className="bg-gray-200 w-full rounded-3xl h-full"></div>
+                      <div className="relative w-full rounded-3xl h-full overflow-hidden">
+                        <Image
+                          src="/images/why_small.jpg"
+                          alt="Hero Background"
+                          fill
+                          priority
+                          className="object-cover"
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -184,7 +207,14 @@ export default function Home() {
         </section>
         <section>
           <div className="container mx-auto">
-            <div className="relative w-full bg-gray-200 h-141 rounded-3xl">
+            <div className="relative overflow-hidden w-full h-141 rounded-3xl">
+              <Image
+                src="/images/video_cover.jpg"
+                alt="Hero Background"
+                fill
+                priority
+                className="object-cover"
+              />
               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-25 h-25 rounded-full bg-white flex items-center justify-center">
                 <Image src="/play.svg" alt="play icon" width={32} height={38} />
               </div>
@@ -215,8 +245,24 @@ export default function Home() {
                 </div>
                 <div className="flex items-end gap-20">
                   <div className="w-[410px] flex justify-between gap-8">
-                    <div className="w-[162px] h-[162px] rounded-3xl bg-gray-200"></div>
-                    <div className="w-[216px] h-[162px] rounded-3xl bg-gray-200"></div>
+                    <div className="relative overflow-hidden w-[162px] h-[162px] rounded-3xl bg-gray-200">
+                      <Image
+                        src="/images/story_small.jpg"
+                        alt="Hero Background"
+                        fill
+                        priority
+                        className="object-cover"
+                      />
+                    </div>
+                    <div className="relative overflow-hidden w-[216px] h-[162px] rounded-3xl bg-gray-200">
+                      <Image
+                        src="/images/story_large.jpg"
+                        alt="Hero Background"
+                        fill
+                        priority
+                        className="object-cover"
+                      />
+                    </div>
                   </div>
                   <div className="w-[850px] flex items-end justify-between">
                     <p className="text-black-400 text-base leading-160 font-dm max-w-101">
@@ -258,11 +304,27 @@ export default function Home() {
                 </div>
               </div>
               <div className="grid grid-cols-2 gap-16">
-                <div className="w-full h-full rounded-3xl bg-gray-200" />
+                <div className="w-full h-full relative overflow-hidden rounded-3xl">
+                  <Image
+                    src="/images/space_1_large.jpg"
+                    alt="Hero Background"
+                    fill
+                    priority
+                    className="object-cover"
+                  />
+                </div>
                 <div className="w-full">
                   <div className="flex gap-6 h-full items-stretch justify-between">
                     <div className="space-y-8 w-105 h-full">
-                      <div className="h-75 w-full rounded-3xl bg-gray-200"></div>
+                      <div className="h-75 w-full rounded-3xl relative overflow-hidden">
+                        <Image
+                          src="/images/space_1_small.jpg"
+                          alt="Hero Background"
+                          fill
+                          priority
+                          className="object-cover"
+                        />
+                      </div>
                       <div className="w-full rounded-3xl bg-primary p-6">
                         <div className="space-y-6">
                           <h3 className="text-white text-2xl leading-110 font-semibold">
@@ -378,8 +440,15 @@ export default function Home() {
                 </h2>
               </div>
               <div className="grid grid-cols-3 gap-10">
-                <div className="mt-14 w-full h-116 rounded-3xl bg-gray-200 p-7 flex flex-col justify-end">
-                  <div className="bg-white rounded-2xl p-5">
+                <div className="mt-14 w-full h-116 rounded-3xl relative overflow-hidden p-7 flex flex-col justify-end">
+                  <Image
+                    src="/images/coach_1.png"
+                    alt="Hero Background"
+                    fill
+                    priority
+                    className="object-cover"
+                  />
+                  <div className="relative z-10 bg-white rounded-2xl p-5">
                     <div className="space-y-2">
                       <h3 className="text-black text-xl font-semibold leading-110">
                         Coach Mia Harper
@@ -390,8 +459,15 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-                <div className="w-full h-116 rounded-3xl bg-gray-200 p-7 flex flex-col justify-end">
-                  <div className="bg-white rounded-2xl p-5">
+                <div className="w-full h-116 rounded-3xl relative overflow-hidden p-7 flex flex-col justify-end">
+                  <Image
+                    src="/images/coach_2.jpg"
+                    alt="Hero Background"
+                    fill
+                    priority
+                    className="object-cover"
+                  />
+                  <div className="relative z-10 bg-white rounded-2xl p-5">
                     <div className="space-y-2">
                       <h3 className="text-black text-xl font-semibold leading-110">
                         Coach Daniel Rivera
@@ -402,8 +478,15 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-                <div className="mt-14 w-full h-116 rounded-3xl bg-gray-200 p-7 flex flex-col justify-end">
-                  <div className="bg-white rounded-2xl p-5">
+                <div className="mt-14 w-full h-116 rounded-3xl relative overflow-hidden p-7 flex flex-col justify-end">
+                  <Image
+                    src="/images/coach_3.jpg"
+                    alt="Hero Background"
+                    fill
+                    priority
+                    className="object-cover"
+                  />
+                  <div className="relative z-10 bg-white rounded-2xl p-5">
                     <div className="space-y-2">
                       <h3 className="text-black text-xl font-semibold leading-110">
                         Coach Kenji Sato
@@ -438,7 +521,15 @@ export default function Home() {
                       goal—helping you grow step by step.
                     </p>
                   </div>
-                  <div className="w-full h-60 rounded-3xl bg-gray-200"></div>
+                  <div className="w-full h-60 rounded-3xl relative overflow-hidden">
+                    <Image
+                      src="/images/classes_main.jpg"
+                      alt="Hero Background"
+                      fill
+                      priority
+                      className="object-cover"
+                    />
+                  </div>
                 </div>
               </div>
               <div className="w-[60%]">
@@ -490,7 +581,15 @@ export default function Home() {
                         </div>
                       </div>
                       <div className="flex gap-8 px-8 pb-8">
-                        <div className="min-w-68 h-45 rounded-2xl bg-gray-200" />
+                        <div className="min-w-68 h-45 rounded-2xl relative overflow-hidden">
+                          <Image
+                            src="/images/classes_jr.jpg"
+                            alt="Hero Background"
+                            fill
+                            priority
+                            className="object-cover"
+                          />{" "}
+                        </div>
                         <div className="flex flex-col justify-between">
                           <p className="text-white leading-160 text-base font-dm">
                             Flexible programs designed for every age, skill
@@ -596,8 +695,15 @@ export default function Home() {
         </section>
         <section className="py-20">
           <div className="container mx-auto">
-            <div className="rounded-3xl bg-gray-200 py-20">
-              <div className="max-w-5xl mx-auto p-14 bg-white rounded-2xl">
+            <div className="rounded-3xl relative overflow-hidden py-20">
+              <Image
+                src="/images/bg_form.jpg"
+                alt="Hero Background"
+                fill
+                priority
+                className="object-cover"
+              />
+              <div className="relative z-10 max-w-5xl mx-auto p-14 bg-white rounded-2xl">
                 <div className="space-y-14">
                   <div className="space-y-4">
                     <h2 className="text-black text-6xl font-bold leading-110 text-center">
@@ -978,8 +1084,15 @@ export default function Home() {
         </section>
         <section className="py-20">
           <div className="container mx-auto">
-            <div className="py-20 w-full bg-gray-200 rounded-3xl">
-              <div className="space-y-14">
+            <div className="py-20 w-full relative overflow-hidden rounded-3xl">
+              <Image
+                src="/images/bg_cta.jpg"
+                alt="Hero Background"
+                fill
+                priority
+                className="object-cover"
+              />
+              <div className="relative z-10 space-y-14">
                 <div className="space-y-4">
                   <h2 className="max-w-228 mx-auto text-center text-white text-8xl font-bold leading-110">
                     TAKE THE FIRST STEP TODAY
@@ -1091,7 +1204,15 @@ export default function Home() {
                             always fun.
                           </p>
                           <div className="flex items-center gap-4">
-                            <div className="h-12 w-12 rounded-full bg-gray-200"></div>
+                            <div className="h-12 w-12 rounded-full relative overflow-hidden">
+                              <Image
+                                src="/images/testimonial_1.jpg"
+                                alt="Hero Background"
+                                fill
+                                priority
+                                className="object-cover"
+                              />
+                            </div>
                             <div className="space-y-0">
                               <h4 className="text-black text-base leading-160">
                                 James Grant
@@ -1152,7 +1273,15 @@ export default function Home() {
                             technique and also made great friends on the court.
                           </p>
                           <div className="flex items-center gap-4">
-                            <div className="h-12 w-12 rounded-full bg-gray-200"></div>
+                            <div className="h-12 w-12 rounded-full relative overflow-hidden">
+                              <Image
+                                src="/images/testimonial_3.jpg"
+                                alt="Hero Background"
+                                fill
+                                priority
+                                className="object-cover"
+                              />
+                            </div>
                             <div className="space-y-0">
                               <h4 className="text-black text-base leading-160">
                                 Kale Maison
@@ -1214,7 +1343,15 @@ export default function Home() {
                             year thanks to Bouncy.
                           </p>
                           <div className="flex items-center gap-4">
-                            <div className="h-12 w-12 rounded-full bg-gray-200"></div>
+                            <div className="h-12 w-12 rounded-full relative overflow-hidden">
+                              <Image
+                                src="/images/testimonial_2.jpg"
+                                alt="Hero Background"
+                                fill
+                                priority
+                                className="object-cover"
+                              />
+                            </div>
                             <div className="space-y-0">
                               <h4 className="text-black text-base leading-160">
                                 Vera Winsley
@@ -1314,7 +1451,7 @@ export default function Home() {
                 <div className="flex-1 space-y-6">
                   <div className="space-y-3">
                     <h2 className="text-white text-5xl leading-110 -tracking-4 font-bold">
-                      BOUNCY
+                      Tennova
                     </h2>
                     <p className="text-white text-base leading-160 font-dm">
                       Coaching for every player, at every level, in every stage
