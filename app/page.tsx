@@ -1,6 +1,14 @@
+"use client";
+import PlacesSlider from "@/components/PlacesSlider";
+import TestimonialSlider from "@/components/TestimonialSlider";
 import Image from "next/image";
+import { useState } from "react";
+import { AnimatePresence, motion } from "framer-motion";
+import { programs } from "@/data";
+import ProgramsAccordion from "@/components/ProgramsAccordion";
 
 export default function Home() {
+  const [openIndex, setOpenIndex] = useState(0);
   return (
     <>
       <header>
@@ -303,125 +311,7 @@ export default function Home() {
                   </p>
                 </div>
               </div>
-              <div className="grid grid-cols-2 gap-16">
-                <div className="w-full h-full relative overflow-hidden rounded-3xl">
-                  <Image
-                    src="/images/space_1_large.jpg"
-                    alt="Hero Background"
-                    fill
-                    priority
-                    className="object-cover"
-                  />
-                </div>
-                <div className="w-full">
-                  <div className="flex gap-6 h-full items-stretch justify-between">
-                    <div className="space-y-8 w-105 h-full">
-                      <div className="h-75 w-full rounded-3xl relative overflow-hidden">
-                        <Image
-                          src="/images/space_1_small.jpg"
-                          alt="Hero Background"
-                          fill
-                          priority
-                          className="object-cover"
-                        />
-                      </div>
-                      <div className="w-full rounded-3xl bg-primary p-6">
-                        <div className="space-y-6">
-                          <h3 className="text-white text-2xl leading-110 font-semibold">
-                            Central Arena
-                          </h3>
-                          <div className="space-y-2">
-                            <div className="text-white text-base leading-160 font-dm flex items-center gap-6">
-                              <svg
-                                xmlns="http://www.w3.org/2000/svg"
-                                width="20"
-                                height="20"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                strokeWidth="2"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                              >
-                                <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
-                                <circle cx="12" cy="10" r="3" />
-                              </svg>
-                              123 Main Street, City Center
-                            </div>
-                            <div className="text-white text-base leading-160 font-dm flex items-center gap-6">
-                              <svg
-                                xmlns="http://www.w3.org/2000/svg"
-                                width="20"
-                                height="20"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                strokeWidth="2"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                              >
-                                <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
-                              </svg>
-                              (123) 456-7890
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="w-30 flex flex-col justify-between">
-                      <div className="space-y-0">
-                        <div className="flex items-end justify-between">
-                          <div className="text-black text-[64px] leading-110 font-semibold">
-                            01
-                          </div>
-                          <div className="text-black-400 leading-110 font-dm font-medium text-2xl mb-3">
-                            /04
-                          </div>
-                        </div>
-                        <div className="text-black-300 text-base font-dm leading-160">
-                          Courts location
-                        </div>
-                      </div>
-                      <div className="flex items-center justify-between">
-                        <div className="w-14 h-14 border border-primary rounded-full flex items-center justify-center">
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="28"
-                            height="28"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            strokeWidth="2"
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            className="text-primary"
-                          >
-                            <path d="m12 19-7-7 7-7" />
-                            <path d="M19 12H5" />
-                          </svg>
-                        </div>
-                        <div className="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="28"
-                            height="28"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            strokeWidth="2"
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            className="text-white"
-                          >
-                            <path d="M5 12h14" />
-                            <path d="m12 5 7 7-7 7" />
-                          </svg>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              <PlacesSlider />
             </div>
           </div>
         </section>
@@ -533,7 +423,7 @@ export default function Home() {
                 </div>
               </div>
               <div className="w-[60%]">
-                <div>
+                {/* <div>
                   <div className="flex items-center justify-between px-8 py-6">
                     <h3 className="text-black text-2xl font-semibold leading-110">
                       Teen Progression
@@ -688,7 +578,8 @@ export default function Home() {
                       </svg>
                     </div>
                   </div>
-                </div>
+                </div> */}
+                <ProgramsAccordion />
               </div>
             </div>
           </div>
@@ -1152,257 +1043,7 @@ export default function Home() {
                   </p>
                 </div>
               </div>
-              <div className="flex items-end justify-between gap-14">
-                <div className="flex-1">
-                  <div className="grid grid-cols-3 gap-6">
-                    <div className="bg-primary-400 rounded-2xl py-8 px-6">
-                      <div className="space-y-20">
-                        <div className="flex items-start justify-between">
-                          <Image
-                            src="/quotes.png"
-                            alt="quotes icon"
-                            width={54}
-                            height={40}
-                          />
-                          <div className="flex items-center gap-1">
-                            <Image
-                              src="/star.png"
-                              alt="star icon"
-                              width={18}
-                              height={17}
-                            />
-                            <Image
-                              src="/star.png"
-                              alt="star icon"
-                              width={18}
-                              height={17}
-                            />
-                            <Image
-                              src="/star.png"
-                              alt="star icon"
-                              width={18}
-                              height={17}
-                            />
-                            <Image
-                              src="/star.png"
-                              alt="star icon"
-                              width={18}
-                              height={17}
-                            />
-                            <Image
-                              src="/star.png"
-                              alt="star icon"
-                              width={18}
-                              height={17}
-                            />
-                          </div>
-                        </div>
-                        <div className="space-y-14">
-                          <p className="text-black text-base leading-160 font-dm">
-                            Bouncy made me fall in love with tennis! The coaches
-                            are patient and motivating, and the classes are
-                            always fun.
-                          </p>
-                          <div className="flex items-center gap-4">
-                            <div className="h-12 w-12 rounded-full relative overflow-hidden">
-                              <Image
-                                src="/images/testimonial_1.jpg"
-                                alt="Hero Background"
-                                fill
-                                priority
-                                className="object-cover"
-                              />
-                            </div>
-                            <div className="space-y-0">
-                              <h4 className="text-black text-base leading-160">
-                                James Grant
-                              </h4>
-                              <p className="text-black text-sm leading-160 font-dm">
-                                College Student
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-primary-400 rounded-2xl py-8 px-6">
-                      <div className="space-y-20">
-                        <div className="flex items-start justify-between">
-                          <Image
-                            src="/quotes.png"
-                            alt="quotes icon"
-                            width={54}
-                            height={40}
-                          />
-                          <div className="flex items-center gap-1">
-                            <Image
-                              src="/star.png"
-                              alt="star icon"
-                              width={18}
-                              height={17}
-                            />
-                            <Image
-                              src="/star.png"
-                              alt="star icon"
-                              width={18}
-                              height={17}
-                            />
-                            <Image
-                              src="/star.png"
-                              alt="star icon"
-                              width={18}
-                              height={17}
-                            />
-                            <Image
-                              src="/star.png"
-                              alt="star icon"
-                              width={18}
-                              height={17}
-                            />
-                            <Image
-                              src="/star.png"
-                              alt="star icon"
-                              width={18}
-                              height={17}
-                            />
-                          </div>
-                        </div>
-                        <div className="space-y-14">
-                          <p className="text-black text-base leading-160 font-dm">
-                            The perfect place to start and grow. I improved my
-                            technique and also made great friends on the court.
-                          </p>
-                          <div className="flex items-center gap-4">
-                            <div className="h-12 w-12 rounded-full relative overflow-hidden">
-                              <Image
-                                src="/images/testimonial_3.jpg"
-                                alt="Hero Background"
-                                fill
-                                priority
-                                className="object-cover"
-                              />
-                            </div>
-                            <div className="space-y-0">
-                              <h4 className="text-black text-base leading-160">
-                                Kale Maison
-                              </h4>
-                              <p className="text-black text-sm leading-160 font-dm">
-                                Marketing Profesional
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-primary-400 rounded-2xl py-8 px-6">
-                      <div className="space-y-20">
-                        <div className="flex items-start justify-between">
-                          <Image
-                            src="/quotes.png"
-                            alt="quotes icon"
-                            width={54}
-                            height={40}
-                          />
-                          <div className="flex items-center gap-1">
-                            <Image
-                              src="/star.png"
-                              alt="star icon"
-                              width={18}
-                              height={17}
-                            />
-                            <Image
-                              src="/star.png"
-                              alt="star icon"
-                              width={18}
-                              height={17}
-                            />
-                            <Image
-                              src="/star.png"
-                              alt="star icon"
-                              width={18}
-                              height={17}
-                            />
-                            <Image
-                              src="/star.png"
-                              alt="star icon"
-                              width={18}
-                              height={17}
-                            />
-                            <Image
-                              src="/star.png"
-                              alt="star icon"
-                              width={18}
-                              height={17}
-                            />
-                          </div>
-                        </div>
-                        <div className="space-y-14">
-                          <p className="text-black text-base leading-160 font-dm">
-                            Their private coaching program boosted my
-                            confidence. I even joined my first tournament last
-                            year thanks to Bouncy.
-                          </p>
-                          <div className="flex items-center gap-4">
-                            <div className="h-12 w-12 rounded-full relative overflow-hidden">
-                              <Image
-                                src="/images/testimonial_2.jpg"
-                                alt="Hero Background"
-                                fill
-                                priority
-                                className="object-cover"
-                              />
-                            </div>
-                            <div className="space-y-0">
-                              <h4 className="text-black text-base leading-160">
-                                Vera Winsley
-                              </h4>
-                              <p className="text-black text-sm leading-160 font-dm">
-                                Software Engineer
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div className="flex items-center justify-between gap-4">
-                  <div className="w-14 h-14 border border-primary rounded-full flex items-center justify-center">
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="28"
-                      height="28"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      className="text-primary"
-                    >
-                      <path d="m12 19-7-7 7-7" />
-                      <path d="M19 12H5" />
-                    </svg>
-                  </div>
-                  <div className="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="28"
-                      height="28"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      className="text-white"
-                    >
-                      <path d="M5 12h14" />
-                      <path d="m12 5 7 7-7 7" />
-                    </svg>
-                  </div>
-                </div>
-              </div>
+              <TestimonialSlider />
             </div>
           </div>
         </section>
