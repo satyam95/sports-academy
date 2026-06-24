@@ -6,34 +6,6 @@ import ProgramsAccordion from "@/components/ProgramsAccordion";
 export default function Home() {
   return (
     <>
-      <header>
-        <div className="container mx-auto">
-          <div className="flex items-center justify-between py-4">
-            <div className="text-black-500 text-2xl leading-110 -tracking-4 font-bold">
-              Tennova
-            </div>
-            <nav>
-              <ul className="flex items-center gap-14">
-                <li className="text-primary text-base font-semibold leading-160 font-dm">
-                  Home
-                </li>
-                <li className="text-black-400 text-base leading-160 font-dm">
-                  About Us
-                </li>
-                <li className="text-black-400 text-base leading-160 font-dm">
-                  Classes
-                </li>
-                <li className="text-black-400 text-base leading-160 font-dm">
-                  Pricing
-                </li>
-              </ul>
-            </nav>
-            <div className="text-white font-dm text-lg leading-160 px-8 py-4 rounded-full bg-primary">
-              Contact Us
-            </div>
-          </div>
-        </div>
-      </header>
       <main>
         <section className="pt-10 pb-20">
           <div className="container mx-auto">
