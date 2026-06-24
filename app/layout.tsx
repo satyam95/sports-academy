@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Hanken_Grotesk, DM_Sans } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 
 const hankenGrotesk = Hanken_Grotesk({
   variable: "--font-hanken",
@@ -32,6 +33,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col" suppressHydrationWarning>
         <Header />
         {children}
+        <Footer />
       </body>
     </html>
   );
