@@ -1,7 +1,3 @@
-import Image from "next/image";
-
-import ProgramsAccordion from "@/components/ProgramsAccordion";
-
 import Hero from "@/components/Hero";
 import WhySection from "@/components/WhySection";
 import VideoSection from "@/components/VideoSection";
@@ -13,6 +9,7 @@ import PricingSection from "@/components/PricingSection";
 import CTASection from "@/components/CTASection";
 import TestimonialSection from "@/components/TestimonialSection";
 import PlacesSection from "@/components/PlacesSection";
+import ClassesSection from "@/components/ClassesSection";
 
 export default function Home() {
   return (
@@ -23,43 +20,7 @@ export default function Home() {
       <StorySection />
       <PlacesSection />
       <TeamsSection />
-      <section className="py-20">
-        <div className="container mx-auto">
-          <div className="w-full flex justify-between gap-15">
-            <div className="w-[40%]">
-              <div className="h-full flex flex-col gap-10 justify-between">
-                <div className="flex flex-col gap-4">
-                  <div className="flex items-center gap-4">
-                    <div className="bg-primary w-2 h-2 rounded-full" />
-                    <div className="text-black text-base leading-160 font-dm">
-                      Classes
-                    </div>
-                  </div>
-                  <h2 className="text-black text-6xl font-bold leading-110">
-                    TRAINING PROGRAMS FOR EVERY PLAYER
-                  </h2>
-                  <p className="text-black-400 leading-160 text-base font-dm">
-                    Flexible programs designed for every age, skill level, and
-                    goal—helping you grow step by step.
-                  </p>
-                </div>
-                <div className="w-full h-60 rounded-3xl relative overflow-hidden">
-                  <Image
-                    src="/images/classes_main.jpg"
-                    alt="Hero Background"
-                    fill
-                    priority
-                    className="object-cover"
-                  />
-                </div>
-              </div>
-            </div>
-            <div className="w-[60%]">
-              <ProgramsAccordion />
-            </div>
-          </div>
-        </div>
-      </section>
+      <ClassesSection />
       <BookingsFormSection />
       <StatsSection />
       <PricingSection />

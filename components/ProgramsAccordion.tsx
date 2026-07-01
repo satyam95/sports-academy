@@ -1,7 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
+import { fadeUp, stagger, buttonHover, cardHover } from "@/lib/animations";
 import { useState } from "react";
 import { programs } from "@/data";
 
@@ -9,13 +10,23 @@ export default function ProgramsAccordion() {
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
-    <div className="space-y-2">
+    <motion.div
+      variants={stagger}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true }}
+      className="space-y-2"
+    >
       {programs.map((program, index) => {
         const isOpen = openIndex === index;
 
         return (
           <motion.div
             key={program.title}
+            variants={fadeUp}
+            whileHover={{
+              y: -3,
+            }}
             layout
             transition={{
               layout: {
@@ -27,10 +38,12 @@ export default function ProgramsAccordion() {
               isOpen ? "bg-primary" : ""
             }`}
           >
-            <button
-              onClick={() =>
-                setOpenIndex(isOpen ? -1 : index)
-              }
+            <motion.button
+              variants={buttonHover}
+              initial="rest"
+              whileHover="hover"
+              whileTap="tap"
+              onClick={() => setOpenIndex(isOpen ? -1 : index)}
               className="w-full flex items-center justify-between px-8 py-6"
             >
               <h3
@@ -46,12 +59,11 @@ export default function ProgramsAccordion() {
                   rotate: isOpen ? 180 : 0,
                 }}
                 transition={{
-                  duration: 0.35,
+                  duration: 0.45,
+                  ease: [0.22, 1, 0.36, 1],
                 }}
                 className={`w-10 h-10 rounded-full flex items-center justify-center ${
-                  isOpen
-                    ? "bg-white border border-primary"
-                    : "bg-primary"
+                  isOpen ? "bg-white border border-primary" : "bg-primary"
                 }`}
               >
                 {isOpen ? (
@@ -88,7 +100,7 @@ export default function ProgramsAccordion() {
                   </svg>
                 )}
               </motion.div>
-            </button>
+            </motion.button>
 
             <motion.div
               initial={false}
@@ -98,26 +110,53 @@ export default function ProgramsAccordion() {
               }}
               transition={{
                 height: {
-                  duration: 0.55,
-                  ease: [0.4, 0, 0.2, 1],
+                  duration: 0.65,
+                  ease: [0.22, 1, 0.36, 1],
                 },
                 opacity: {
-                  duration: 0.3,
+                  duration: 0.35,
                 },
               }}
               className="overflow-hidden"
             >
               <div className="flex gap-8 px-8 pb-8">
-                <div className="min-w-68 h-45 rounded-2xl relative overflow-hidden">
+                <motion.div
+                  initial={{
+                    scale: 0.96,
+                    opacity: 0,
+                  }}
+                  animate={{
+                    scale: isOpen ? 1 : 0.96,
+                    opacity: isOpen ? 1 : 0,
+                  }}
+                  transition={{
+                    duration: 0.4,
+                  }}
+                  className="group min-w-68 h-45 rounded-2xl relative overflow-hidden"
+                >
                   <Image
                     src={program.image}
                     alt={program.title}
                     fill
-                    className="object-cover"
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
                   />
-                </div>
+                </motion.div>
 
-                <div className="flex flex-col justify-between">
+                <motion.div
+                  initial={{
+                    opacity: 0,
+                    y: 20,
+                  }}
+                  animate={{
+                    opacity: isOpen ? 1 : 0,
+                    y: isOpen ? 0 : 20,
+                  }}
+                  transition={{
+                    duration: 0.35,
+                    delay: isOpen ? 0.15 : 0,
+                  }}
+                  className="flex flex-col justify-between"
+                >
                   <p className="text-white leading-160 text-base font-dm">
                     {program.description}
                   </p>
@@ -150,12 +189,12 @@ export default function ProgramsAccordion() {
                       </p>
                     </div>
                   </div>
-                </div>
+                </motion.div>
               </div>
             </motion.div>
           </motion.div>
         );
       })}
-    </div>
+    </motion.div>
   );
 }
