@@ -8,7 +8,7 @@ import PlacesSlider from "./PlacesSlider";
 const PlacesSection = () => {
   return (
     <section className="py-20">
-      <div className="container mx-auto">
+      <div className="container mx-auto px-4 xl:px-0">
         <div className="space-y-14">
           <motion.div
             variants={stagger}

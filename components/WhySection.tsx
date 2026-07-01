@@ -7,14 +7,14 @@ import Image from "next/image";
 const WhySection = () => {
   return (
     <section className="pt-20 pb-32">
-      <div className="container mx-auto">
+      <div className="container mx-auto px-4 xl:px-0">
         <div className="space-y-14">
           <motion.div
             variants={fadeUp}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            className="flex items-end gap-21"
+            className="flex items-end gap-16 xl:gap-21"
           >
             <div className="w-1/2">
               <div className="space-y-4">
@@ -41,10 +41,10 @@ const WhySection = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            className="flex items-start gap-21"
+            className="flex items-start gap-16 xl:gap-21"
           >
             <div className="w-1/2">
-              <div className="grid grid-cols-2 gap-10">
+              <div className="grid grid-cols-2 gap-8 xl:gap-10">
                 <motion.div
                   variants={imageReveal}
                   whileHover={{ scale: 1.02 }}
@@ -59,7 +59,7 @@ const WhySection = () => {
                     className="object-cover"
                   />
                 </motion.div>
-                <div className="flex flex-col gap-10 h-full">
+                <div className="flex flex-col gap-8 xl:gap-10 h-full">
                   <motion.div
                     variants={fadeUp}
                     whileHover={{

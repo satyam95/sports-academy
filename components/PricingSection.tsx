@@ -6,8 +6,8 @@ import { fadeUp, stagger, cardHover, buttonHover } from "@/lib/animations";
 const PricingSection = () => {
   return (
     <section className="py-20">
-      <div className="container mx-auto">
-        <div className="w-full flex justify-between gap-25">
+      <div className="container mx-auto px-4 xl:px-0">
+        <div className="w-full flex justify-between gap-10 xl:gap-25">
           <div className="w-[28%]">
             <motion.div
               variants={fadeUp}

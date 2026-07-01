@@ -12,7 +12,7 @@ const VideoSection = () => {
       whileInView="visible"
       viewport={{ once: true, amount: 0.2 }}
     >
-      <div className="container mx-auto">
+      <div className="container mx-auto px-4 xl:px-0">
         <motion.div
           variants={imageReveal}
           whileHover={{

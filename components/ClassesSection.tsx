@@ -8,13 +8,13 @@ import ProgramsAccordion from "./ProgramsAccordion";
 const ClassesSection = () => {
   return (
     <section className="py-20">
-      <div className="container mx-auto">
+      <div className="container mx-auto px-4 xl:px-0">
         <motion.div
           variants={stagger}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
-          className="w-full flex justify-between gap-15"
+          className="w-full flex justify-between gap-10 xl:gap-15"
         >
           <div className="w-[40%]">
             <div className="h-full flex flex-col gap-10 justify-between">

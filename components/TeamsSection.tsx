@@ -2,12 +2,12 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { fadeUp, stagger, imageReveal, cardHover } from "@/lib/animations";
+import { fadeUp, stagger } from "@/lib/animations";
 
 const TeamsSection = () => {
   return (
     <section className="py-20">
-      <div className="container mx-auto">
+      <div className="container mx-auto px-4 xl:px-0">
         <div className="space-y-14">
           <motion.div
             variants={fadeUp}
@@ -31,7 +31,7 @@ const TeamsSection = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            className="grid grid-cols-3 gap-10"
+            className="grid grid-cols-3 gap-8 xl:gap-10"
           >
             <motion.div
               variants={fadeUp}

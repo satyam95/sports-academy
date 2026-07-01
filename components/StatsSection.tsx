@@ -1,12 +1,12 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { fadeUp, stagger, cardHover } from "@/lib/animations";
+import { fadeUp, stagger } from "@/lib/animations";
 
 const StatsSection = () => {
   return (
     <section className="pt-12 pb-20">
-      <div className="container mx-auto">
+      <div className="container mx-auto px-4 xl:px-0">
         <motion.div
           variants={stagger}
           initial="hidden"

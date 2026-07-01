@@ -11,7 +11,7 @@ export default function PlacesSlider() {
   const place = places[index];
 
   return (
-    <div className="grid grid-cols-2 gap-10">
+    <div className="grid grid-cols-2 gap-8">
       <AnimatePresence mode="wait" custom={direction}>
         <motion.div
           key={index}
@@ -46,7 +46,7 @@ export default function PlacesSlider() {
             transition={{
               duration: 0.5,
             }}
-            className="space-y-8 w-105"
+            className="space-y-8 w-82 xl:w-105"
           >
             <motion.div
               variants={cardHover}

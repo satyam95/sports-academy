@@ -13,7 +13,7 @@ const Footer = () => {
       }}
       className="py-15"
     >
-      <div className="container mx-auto">
+      <div className="container mx-auto px-4 xl:px-0">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}

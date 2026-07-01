@@ -14,7 +14,7 @@ import {
 const StorySection = () => {
   return (
     <section className="pb-20 pt-32">
-      <div className="container mx-auto">
+      <div className="container mx-auto px-4 xl:px-0">
         <div className="space-y-14">
           <motion.div
             variants={fadeUp}
@@ -85,7 +85,7 @@ const StorySection = () => {
                   />
                 </motion.div>
               </div>
-              <div className="w-[850px] flex items-end justify-between">
+              <div className="w-[850px] flex flex-col xl:flex-row gap-4 xl:gap-0 items-end justify-between">
                 <motion.p
                   variants={fadeLeft}
                   className="text-black-400 text-base leading-160 font-dm max-w-101"

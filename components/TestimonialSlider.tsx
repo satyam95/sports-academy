@@ -54,7 +54,7 @@ export default function TestimonialSlider() {
   }, [index]);
 
   return (
-    <div className="flex items-end justify-between gap-14">
+    <div className="flex items-end justify-between gap-8 xl:gap-14">
       <div className="flex-1 overflow-hidden">
         <motion.div
           className="flex gap-6"
