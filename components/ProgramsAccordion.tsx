@@ -15,7 +15,7 @@ export default function ProgramsAccordion() {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true }}
-      className="space-y-2"
+      className="md:space-y-2"
     >
       {programs.map((program, index) => {
         const isOpen = openIndex === index;
@@ -44,10 +44,10 @@ export default function ProgramsAccordion() {
               whileHover="hover"
               whileTap="tap"
               onClick={() => setOpenIndex(isOpen ? -1 : index)}
-              className="w-full flex items-center justify-between px-8 py-6"
+              className="w-full flex items-center justify-between px-6 md:px-8 py-6"
             >
               <h3
-                className={`text-2xl font-semibold leading-110 transition-colors duration-300 ${
+                className={`text-lg md:text-2xl font-semibold leading-110 transition-colors duration-300 ${
                   isOpen ? "text-white" : "text-black"
                 }`}
               >
@@ -62,7 +62,7 @@ export default function ProgramsAccordion() {
                   duration: 0.45,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                className={`w-10 h-10 rounded-full flex items-center justify-center ${
+                className={`w-7 h-7 md:w-10 md:h-10 rounded-full flex items-center justify-center ${
                   isOpen ? "bg-white border border-primary" : "bg-primary"
                 }`}
               >
@@ -77,7 +77,7 @@ export default function ProgramsAccordion() {
                     strokeWidth="2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    className="text-primary"
+                    className="text-primary h-4 w-4 md:h-5 md:w-5"
                   >
                     <path d="m5 12 7-7 7 7" />
                     <path d="M12 19V5" />
@@ -93,7 +93,7 @@ export default function ProgramsAccordion() {
                     strokeWidth="2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    className="text-white"
+                    className="text-white h-4 w-4 md:h-5 md:w-5"
                   >
                     <path d="M5 12h14" />
                     <path d="m12 5 7 7-7 7" />
@@ -119,7 +119,7 @@ export default function ProgramsAccordion() {
               }}
               className="overflow-hidden"
             >
-              <div className="flex gap-8 px-8 pb-8">
+              <div className="flex flex-col md:flex-row gap-6 md:gap-8 px-6 md:px-8 pb-6 md:pb-8">
                 <motion.div
                   initial={{
                     scale: 0.96,
@@ -141,7 +141,6 @@ export default function ProgramsAccordion() {
                     className="object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                 </motion.div>
-
                 <motion.div
                   initial={{
                     opacity: 0,
@@ -155,15 +154,15 @@ export default function ProgramsAccordion() {
                     duration: 0.35,
                     delay: isOpen ? 0.15 : 0,
                   }}
-                  className="flex flex-col justify-between"
+                  className="flex gap-6 md:gap-0 flex-col justify-between"
                 >
-                  <p className="text-white leading-160 text-base font-dm">
+                  <p className="text-white leading-160 text-sm md:text-base font-dm">
                     {program.description}
                   </p>
 
-                  <div className="grid grid-cols-2 gap-6">
+                  <div className="grid grid-cols-2 gap-0 md:gap-6">
                     <div className="space-y-2">
-                      <h4 className="text-white leading-160 text-base">
+                      <h4 className="text-white leading-160 text-sm md:text-base">
                         Schedule:
                       </h4>
 
@@ -171,20 +170,19 @@ export default function ProgramsAccordion() {
                         {program.schedule.map((item) => (
                           <p
                             key={item}
-                            className="text-white leading-160 text-base font-dm"
+                            className="text-white leading-160 text-sm md:text-base font-dm"
                           >
                             {item}
                           </p>
                         ))}
                       </div>
                     </div>
-
-                    <div className="space-y-2">
-                      <h4 className="text-white leading-160 text-base">
+                    <div className="space-y-2 pl-8 md:pl-0">
+                      <h4 className="text-white leading-160 text-sm md:text-base">
                         Level:
                       </h4>
 
-                      <p className="text-white leading-160 text-base font-dm">
+                      <p className="text-white leading-160 text-sm md:text-base font-dm">
                         {program.level}
                       </p>
                     </div>
