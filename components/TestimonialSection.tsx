@@ -1,0 +1,56 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { fadeUp, stagger } from "@/lib/animations";
+
+import TestimonialSlider from "./TestimonialSlider";
+
+const TestimonialSection = () => {
+  return (
+    <section className="py-20">
+      <div className="container mx-auto">
+        <div className="space-y-14">
+          <motion.div
+            variants={stagger}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.25 }}
+            className="flex items-end gap-16"
+          >
+            <div className="w-1/2">
+              <motion.div variants={fadeUp} className="space-y-4">
+                <div className="flex items-center gap-4">
+                  <div className="bg-primary w-2 h-2 rounded-full" />
+                  <div className="text-black text-base leading-160 font-dm">
+                    Testimonial
+                  </div>
+                </div>
+                <h2 className="text-black text-6xl font-bold leading-110">
+                  WHAT PLAYERS SAY
+                </h2>
+              </motion.div>
+            </div>
+            <div className="w-1/2">
+              <motion.p
+                variants={fadeUp}
+                className="text-right text-black-400 text-base leading-160 font-dm"
+              >
+                See how bouncy helps players build skills and confidence.
+              </motion.p>
+            </div>
+          </motion.div>
+          <motion.div
+            variants={fadeUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+          >
+            <TestimonialSlider />
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default TestimonialSection;

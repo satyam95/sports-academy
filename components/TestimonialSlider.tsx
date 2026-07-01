@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { buttonHover, cardHover } from "@/lib/animations";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { testimonials } from "@/data";
@@ -8,10 +9,7 @@ import { testimonials } from "@/data";
 export default function TestimonialSlider() {
   const visibleCards = 3;
 
-  const slides = [
-    ...testimonials,
-    ...testimonials.slice(0, visibleCards),
-  ];
+  const slides = [...testimonials, ...testimonials.slice(0, visibleCards)];
 
   const [index, setIndex] = useState(0);
   const [transition, setTransition] = useState(true);
@@ -75,8 +73,11 @@ export default function TestimonialSlider() {
           }
         >
           {slides.map((item, idx) => (
-            <div
+            <motion.div
               key={idx}
+              variants={cardHover}
+              initial="rest"
+              whileHover="hover"
               className="min-w-[calc((100%-48px)/3)] flex-1 bg-primary-400 rounded-2xl py-8 px-6"
             >
               <div className="space-y-20">
@@ -107,14 +108,22 @@ export default function TestimonialSlider() {
                   </p>
 
                   <div className="flex items-center gap-4">
-                    <div className="h-12 w-12 rounded-full relative overflow-hidden">
+                    <motion.div
+                      whileHover={{
+                        scale: 1.08,
+                      }}
+                      transition={{
+                        duration: 0.2,
+                      }}
+                      className="h-12 w-12 rounded-full relative overflow-hidden"
+                    >
                       <Image
                         src={item.image}
                         alt={item.name}
                         fill
                         className="object-cover"
                       />
-                    </div>
+                    </motion.div>
 
                     <div>
                       <h4 className="text-black text-base leading-160">
@@ -128,13 +137,17 @@ export default function TestimonialSlider() {
                   </div>
                 </div>
               </div>
-            </div>
+            </motion.div>
           ))}
         </motion.div>
       </div>
 
       <div className="flex items-center justify-between gap-4">
-        <button
+        <motion.button
+          variants={buttonHover}
+          initial="rest"
+          whileHover="hover"
+          whileTap="tap"
           onClick={prev}
           className="w-14 h-14 border border-primary rounded-full flex items-center justify-center"
         >
@@ -153,9 +166,13 @@ export default function TestimonialSlider() {
             <path d="m12 19-7-7 7-7" />
             <path d="M19 12H5" />
           </svg>
-        </button>
+        </motion.button>
 
-        <button
+        <motion.button
+          variants={buttonHover}
+          initial="rest"
+          whileHover="hover"
+          whileTap="tap"
           onClick={next}
           className="w-14 h-14 bg-primary rounded-full flex items-center justify-center"
         >
@@ -174,7 +191,7 @@ export default function TestimonialSlider() {
             <path d="M5 12h14" />
             <path d="m12 5 7 7-7 7" />
           </svg>
-        </button>
+        </motion.button>
       </div>
     </div>
   );
