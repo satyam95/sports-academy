@@ -5,6 +5,7 @@ import ProgramsAccordion from "@/components/ProgramsAccordion";
 import Hero from "@/components/Hero";
 import WhySection from "@/components/WhySection";
 import VideoSection from "@/components/VideoSection";
+import StorySection from "@/components/StorySection";
 
 export default function Home() {
   return (
@@ -12,64 +13,7 @@ export default function Home() {
       <Hero />
       <WhySection />
       <VideoSection />
-      <section className="pb-20 pt-32">
-        <div className="container mx-auto">
-          <div className="space-y-14">
-            <div className="space-y-4">
-              <div className="flex items-center gap-4">
-                <div className="bg-primary w-2 h-2 rounded-full" />
-                <div className="text-black text-base leading-160 font-dm">
-                  Our Story
-                </div>
-              </div>
-              <h2 className="text-black text-6xl font-bold leading-110">
-                HOW BOUNCY BEGAN
-              </h2>
-            </div>
-            <div className="space-y-11">
-              <div className="max-w-[790px] ml-auto">
-                <p className="text-black-400 leading-160 text-3xl font-dm">
-                  With a strong belief in community-driven sports, we built a
-                  program that welcomes beginners and nurtures aspiring
-                  champions.
-                </p>
-              </div>
-              <div className="flex items-end gap-20">
-                <div className="w-[410px] flex justify-between gap-8">
-                  <div className="relative overflow-hidden w-[162px] h-[162px] rounded-3xl bg-gray-200">
-                    <Image
-                      src="/images/story_small.jpg"
-                      alt="Hero Background"
-                      fill
-                      priority
-                      className="object-cover"
-                    />
-                  </div>
-                  <div className="relative overflow-hidden w-[216px] h-[162px] rounded-3xl bg-gray-200">
-                    <Image
-                      src="/images/story_large.jpg"
-                      alt="Hero Background"
-                      fill
-                      priority
-                      className="object-cover"
-                    />
-                  </div>
-                </div>
-                <div className="w-[850px] flex items-end justify-between">
-                  <p className="text-black-400 text-base leading-160 font-dm max-w-101">
-                    Every lesson is designed to balance skill, fitness, and fun.
-                    Our mission is simple: to grow the love of tennis, one
-                    player at a time.
-                  </p>
-                  <div className="text-white leading-160 font-dm text-lg bg-primary px-8 py-4 rounded-full">
-                    Start Your Journey
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <StorySection />
       <section className="py-20">
         <div className="container mx-auto">
           <div className="space-y-14">
