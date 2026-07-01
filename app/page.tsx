@@ -1,6 +1,7 @@
 import Image from "next/image";
-import PlacesSlider from "@/components/PlacesSlider";
+
 import ProgramsAccordion from "@/components/ProgramsAccordion";
+
 import Hero from "@/components/Hero";
 import WhySection from "@/components/WhySection";
 import VideoSection from "@/components/VideoSection";
@@ -11,6 +12,7 @@ import StatsSection from "@/components/StatsSection";
 import PricingSection from "@/components/PricingSection";
 import CTASection from "@/components/CTASection";
 import TestimonialSection from "@/components/TestimonialSection";
+import PlacesSection from "@/components/PlacesSection";
 
 export default function Home() {
   return (
@@ -19,33 +21,7 @@ export default function Home() {
       <WhySection />
       <VideoSection />
       <StorySection />
-      <section className="py-20">
-        <div className="container mx-auto">
-          <div className="space-y-14">
-            <div className="flex items-end gap-16">
-              <div className="w-1/2">
-                <div className="space-y-4">
-                  <div className="flex items-center gap-4">
-                    <div className="bg-primary w-2 h-2 rounded-full" />
-                    <div className="text-black text-base leading-160 font-dm">
-                      Courts
-                    </div>
-                  </div>
-                  <h2 className="text-black text-6xl font-bold leading-110">
-                    YOUR TENNIS SPACES
-                  </h2>
-                </div>
-              </div>
-              <div className="w-1/2">
-                <p className="text-right text-black-400 text-base leading-160 font-dm">
-                  Play on world-class courts designed for every player’s needs.
-                </p>
-              </div>
-            </div>
-            <PlacesSlider />
-          </div>
-        </div>
-      </section>
+      <PlacesSection />
       <TeamsSection />
       <section className="py-20">
         <div className="container mx-auto">

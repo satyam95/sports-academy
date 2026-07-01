@@ -4,7 +4,7 @@ import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { places } from "@/data";
 import { useSlider } from "@/hooks/useSlider";
-import { variants } from "@/lib/animations";
+import { variants, buttonHover, cardHover } from "@/lib/animations";
 
 export default function PlacesSlider() {
   const { index, direction, next, prev } = useSlider(places.length);
@@ -24,13 +24,13 @@ export default function PlacesSlider() {
             duration: 0.5,
             ease: "easeInOut",
           }}
-          className="relative overflow-hidden rounded-3xl h-full"
+          className="group relative overflow-hidden rounded-3xl h-full"
         >
           <Image
             src={place.large}
             fill
             alt={place.title}
-            className="object-cover"
+            className="object-cover transition-transform duration-700 group-hover:scale-105"
           />
         </motion.div>
       </AnimatePresence>
@@ -48,15 +48,25 @@ export default function PlacesSlider() {
             }}
             className="space-y-8 w-105"
           >
-            <div className="relative h-75 rounded-3xl overflow-hidden">
+            <motion.div
+              variants={cardHover}
+              initial="rest"
+              whileHover="hover"
+              className="group relative h-75 rounded-3xl overflow-hidden"
+            >
               <Image
                 src={place.small}
                 fill
                 alt={place.title}
-                className="object-cover"
+                className="object-cover transition-transform duration-700 group-hover:scale-105"
               />
-            </div>
-            <div className="bg-primary rounded-3xl p-6">
+            </motion.div>
+            <motion.div
+              variants={cardHover}
+              initial="rest"
+              whileHover="hover"
+              className="bg-primary rounded-3xl p-6"
+            >
               <div className="space-y-6">
                 <h3 className="text-white text-2xl leading-110 font-semibold">
                   {place.title}
@@ -97,7 +107,7 @@ export default function PlacesSlider() {
                   </p>
                 </div>
               </div>
-            </div>
+            </motion.div>
           </motion.div>
         </AnimatePresence>
         <div className="w-30 flex flex-col justify-between">
@@ -105,9 +115,25 @@ export default function PlacesSlider() {
             <AnimatePresence mode="wait">
               <motion.div
                 key={index}
-                initial={{ y: 20, opacity: 0 }}
-                animate={{ y: 0, opacity: 1 }}
-                exit={{ y: -20, opacity: 0 }}
+                initial={{
+                  y: 24,
+                  opacity: 0,
+                  scale: 0.96,
+                }}
+                animate={{
+                  y: 0,
+                  opacity: 1,
+                  scale: 1,
+                }}
+                exit={{
+                  y: -24,
+                  opacity: 0,
+                  scale: 0.96,
+                }}
+                transition={{
+                  duration: 0.45,
+                  ease: [0.22, 1, 0.36, 1],
+                }}
                 className="flex items-end justify-between"
               >
                 <div className="text-black text-[64px] leading-110 font-semibold">
@@ -123,7 +149,11 @@ export default function PlacesSlider() {
             </div>
           </div>
           <div className="flex items-center justify-between">
-            <button
+            <motion.button
+              variants={buttonHover}
+              initial="rest"
+              whileHover="hover"
+              whileTap="tap"
               onClick={prev}
               className="w-14 h-14 border border-primary rounded-full flex items-center justify-center"
             >
@@ -142,8 +172,12 @@ export default function PlacesSlider() {
                 <path d="m12 19-7-7 7-7" />
                 <path d="M19 12H5" />
               </svg>
-            </button>
-            <button
+            </motion.button>
+            <motion.button
+              variants={buttonHover}
+              initial="rest"
+              whileHover="hover"
+              whileTap="tap"
               onClick={next}
               className="w-14 h-14 bg-primary rounded-full flex items-center justify-center"
             >
@@ -162,7 +196,7 @@ export default function PlacesSlider() {
                 <path d="M5 12h14" />
                 <path d="m12 5 7 7-7 7" />
               </svg>
-            </button>
+            </motion.button>
           </div>
         </div>
       </div>
