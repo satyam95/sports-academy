@@ -21,7 +21,7 @@ const VideoSection = () => {
           transition={{
             duration: 0.4,
           }}
-          className="group relative overflow-hidden w-full h-120 lg:h-141 rounded-3xl"
+          className="group relative overflow-hidden w-full h-44 md:h-120 lg:h-141 rounded-3xl"
         >
           <Image
             src="/images/video_cover.jpg"
@@ -50,7 +50,7 @@ const VideoSection = () => {
               duration: 0.5,
               ease: [0.22, 1, 0.36, 1],
             }}
-            className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-25 h-25 rounded-full bg-white flex items-center justify-center cursor-pointer"
+            className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-9 md:w-25 h-9 md:h-25 rounded-full bg-white flex items-center justify-center cursor-pointer"
           >
             <motion.div
               whileHover={{
@@ -60,7 +60,13 @@ const VideoSection = () => {
                 duration: 0.2,
               }}
             >
-              <Image src="/play.svg" alt="play icon" width={32} height={38} />
+              <Image
+                src="/play.svg"
+                alt="play icon"
+                width={32}
+                height={38}
+                className="w-3 h-3.5 md:w-8 md:h-[38px]"
+              />
             </motion.div>
           </motion.div>
         </motion.div>
