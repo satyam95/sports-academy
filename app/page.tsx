@@ -8,6 +8,7 @@ import VideoSection from "@/components/VideoSection";
 import StorySection from "@/components/StorySection";
 import TeamsSection from "@/components/TeamsSection";
 import BookingsFormSection from "@/components/BookingsFormSection";
+import StatsSection from "@/components/StatsSection";
 
 export default function Home() {
   return (
@@ -82,44 +83,7 @@ export default function Home() {
         </div>
       </section>
       <BookingsFormSection />
-      <section className="pt-12 pb-20">
-        <div className="container mx-auto">
-          <div className="grid grid-cols-4">
-            <div className="flex flex-col items-center gap-2">
-              <h3 className="text-black text-[64px] leading-110 font-semibold">
-                500+
-              </h3>
-              <p className="text-black-400 text-base leading-160 font-dm">
-                Students Trained
-              </p>
-            </div>
-            <div className="flex flex-col items-center gap-2">
-              <h3 className="text-black text-[64px] leading-110 font-semibold">
-                15
-              </h3>
-              <p className="text-black-400 text-base leading-160 font-dm">
-                Years of Experience
-              </p>
-            </div>
-            <div className="flex flex-col items-center gap-2">
-              <h3 className="text-black text-[64px] leading-110 font-semibold">
-                10+
-              </h3>
-              <p className="text-black-400 text-base leading-160 font-dm">
-                Proefessional Coaches
-              </p>
-            </div>
-            <div className="flex flex-col items-center gap-2">
-              <h3 className="text-black text-[64px] leading-110 font-semibold">
-                90%
-              </h3>
-              <p className="text-black-400 text-base leading-160 font-dm">
-                Facility Utilization Rate
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
+      <StatsSection />
       <section className="py-20">
         <div className="container mx-auto">
           <div className="w-full flex justify-between gap-25">
