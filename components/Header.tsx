@@ -24,7 +24,7 @@ export default function Header() {
     <header
       className={`sticky top-0 z-50 transition-all duration-500 ${scrolled ? "backdrop-blur-xl bg-white/80 shadow-sm" : "bg-transparent"}`}
     >
-      <div className="container mx-auto px-4 xl:px-0">
+      <div className="hidden md:block container mx-auto px-4 xl:px-0">
         <motion.div
           variants={headerContainer}
           initial="hidden"

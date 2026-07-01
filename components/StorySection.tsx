@@ -46,8 +46,8 @@ const StorySection = () => {
                 program that welcomes beginners and nurtures aspiring champions.
               </p>
             </motion.div>
-            <motion.div variants={fadeUp} className="flex items-end gap-20">
-              <div className="w-[410px] flex justify-between gap-8">
+            <motion.div variants={fadeUp} className="flex flex-col md:flex-row items-end gap-20">
+              <div className="md:w-[410px] flex justify-between gap-8">
                 <motion.div
                   variants={imageReveal}
                   whileHover={{
@@ -85,7 +85,7 @@ const StorySection = () => {
                   />
                 </motion.div>
               </div>
-              <div className="w-[850px] flex flex-col xl:flex-row gap-4 xl:gap-0 items-end justify-between">
+              <div className="md:w-[850px] flex flex-col xl:flex-row gap-4 xl:gap-0 items-end justify-between">
                 <motion.p
                   variants={fadeLeft}
                   className="text-black-400 text-base leading-160 font-dm max-w-101"

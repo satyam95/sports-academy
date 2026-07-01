@@ -11,7 +11,7 @@ const Footer = () => {
         duration: 0.8,
         ease: [0.22, 1, 0.36, 1],
       }}
-      className="py-10 lg:py-15"
+      className="py-4 md:py-10 lg:py-15"
     >
       <div className="container mx-auto px-4 xl:px-0">
         <motion.div
@@ -22,15 +22,15 @@ const Footer = () => {
             duration: 0.9,
             ease: [0.22, 1, 0.36, 1],
           }}
-          className="bg-primary p-10 lg:p-15 pb-6 rounded-4xl"
+          className="bg-primary p-6 md:p-10 lg:p-15 pb-6 rounded-4xl"
         >
-          <div className="pb-14 border-b-1 border-white/40">
-            <div className="flex items-start justify-between">
+          <div className="pb-10 md:pb-14 border-b-1 border-white/40">
+            <div className="flex flex-col md:flex-row md:items-start justify-center md:justify-between gap-8 md:gap-0">
               <div className="space-y-4">
-                <h3 className="max-w-98 text-white text-4xl font-semibold leading-110">
+                <h3 className="max-w-98 text-center md:text-left text-white text-2xl md:text-4xl font-semibold leading-110">
                   Stay updated with special offers from us!
                 </h3>
-                <p className="text-white text-base leading-160 font-dm">
+                <p className="text-center md:text-left text-white text-sm md:text-base leading-160 font-dm">
                   Coaching for every player, at every level, in every stage of
                   the game.
                 </p>
@@ -42,7 +42,7 @@ const Footer = () => {
                 transition={{
                   duration: 0.25,
                 }}
-                className="w-106 rounded-full bg-white p-2 pl-6 flex items-center justify-between"
+                className="w-full md:w-106 rounded-full bg-white p-2 pl-6 flex items-center justify-between"
               >
                 <input
                   placeholder="Enter your email here"
@@ -80,8 +80,8 @@ const Footer = () => {
               </motion.div>
             </div>
           </div>
-          <div className="py-14">
-            <div className="flex items-start justify-between">
+          <div className="py-10 md:py-14">
+            <div className="flex flex-col md:flex-row items-start justify-between gap-8 md:gap-0">
               <div className="flex-1 space-y-6">
                 <div className="space-y-3">
                   <motion.h2
@@ -95,7 +95,7 @@ const Footer = () => {
                   >
                     Tennova
                   </motion.h2>
-                  <p className="text-white text-base leading-160 font-dm">
+                  <p className="text-white text-sm md:text-base leading-160 font-dm">
                     Coaching for every player, at every level, in every stage of
                     the game.
                   </p>
@@ -145,10 +145,10 @@ const Footer = () => {
                   </motion.div>
                 </div>
               </div>
-              <div className="w-106">
-                <div className="flex items-start justify-between">
-                  <div className="space-y-4">
-                    <h3 className="text-white text-lg leading-160 font-dm font-bold">
+              <div className="w-full md:w-106">
+                <div className="flex items-start justify-between gap-10 md:gap-0">
+                  <div className="w-25 space-y-4">
+                    <h3 className="text-white text-base md:text-lg leading-160 font-dm font-bold">
                       Quick Links
                     </h3>
                     <ul className="space-y-2">
@@ -159,7 +159,7 @@ const Footer = () => {
                         transition={{
                           duration: 0.2,
                         }}
-                        className="text-white text-base leading-160 font-dm cursor-pointer"
+                        className="text-white text-sm md:text-base leading-160 font-dm cursor-pointer"
                       >
                         Home
                       </motion.li>
@@ -170,7 +170,7 @@ const Footer = () => {
                         transition={{
                           duration: 0.2,
                         }}
-                        className="text-white text-base leading-160 font-dm cursor-pointer"
+                        className="text-white text-sm md:text-base leading-160 font-dm cursor-pointer"
                       >
                         About
                       </motion.li>
@@ -181,7 +181,7 @@ const Footer = () => {
                         transition={{
                           duration: 0.2,
                         }}
-                        className="text-white text-base leading-160 font-dm cursor-pointer"
+                        className="text-white text-sm md:text-base leading-160 font-dm cursor-pointer"
                       >
                         Classes
                       </motion.li>
@@ -192,14 +192,14 @@ const Footer = () => {
                         transition={{
                           duration: 0.2,
                         }}
-                        className="text-white text-base leading-160 font-dm cursor-pointer"
+                        className="text-white text-sm md:text-base leading-160 font-dm cursor-pointer"
                       >
                         Pricing
                       </motion.li>
                     </ul>
                   </div>
                   <div className="space-y-4">
-                    <h3 className="text-white text-lg leading-160 font-dm font-bold">
+                    <h3 className="text-white text-base md:text-lg leading-160 font-dm font-bold">
                       Contact
                     </h3>
                     <ul className="space-y-2">
@@ -210,7 +210,7 @@ const Footer = () => {
                         transition={{
                           duration: 0.2,
                         }}
-                        className="text-white text-base leading-160 font-dm flex items-center gap-2"
+                        className="text-white text-sm md:text-base leading-160 font-dm flex items-start md:items-center gap-2"
                       >
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -236,7 +236,7 @@ const Footer = () => {
                         transition={{
                           duration: 0.2,
                         }}
-                        className="text-white text-base leading-160 font-dm flex items-center gap-2"
+                        className="text-white text-sm md:text-base leading-160 font-dm flex items-start md:items-center gap-2"
                       >
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -261,7 +261,7 @@ const Footer = () => {
                         transition={{
                           duration: 0.2,
                         }}
-                        className="text-white text-base leading-160 font-dm flex items-center gap-2"
+                        className="text-white text-sm md:text-base leading-160 font-dm flex items-start md:items-center gap-2"
                       >
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -295,7 +295,7 @@ const Footer = () => {
                 duration: 1,
                 delay: 0.3,
               }}
-              className="text-white text-base text-center leading-160 font-dm"
+              className="text-white text-sm md:text-base text-center leading-160 font-dm"
             >
               © 2025 Bouncy. All Rights Reserved.
             </motion.div>
