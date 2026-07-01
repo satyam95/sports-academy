@@ -4,28 +4,14 @@ import TestimonialSlider from "@/components/TestimonialSlider";
 import ProgramsAccordion from "@/components/ProgramsAccordion";
 import Hero from "@/components/Hero";
 import WhySection from "@/components/WhySection";
+import VideoSection from "@/components/VideoSection";
 
 export default function Home() {
   return (
     <main>
       <Hero />
       <WhySection />
-      <section>
-        <div className="container mx-auto">
-          <div className="relative overflow-hidden w-full h-141 rounded-3xl">
-            <Image
-              src="/images/video_cover.jpg"
-              alt="Hero Background"
-              fill
-              priority
-              className="object-cover"
-            />
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-25 h-25 rounded-full bg-white flex items-center justify-center">
-              <Image src="/play.svg" alt="play icon" width={32} height={38} />
-            </div>
-          </div>
-        </div>
-      </section>
+      <VideoSection />
       <section className="pb-20 pt-32">
         <div className="container mx-auto">
           <div className="space-y-14">
