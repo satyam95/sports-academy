@@ -5,7 +5,7 @@ import { fadeUp, stagger } from "@/lib/animations";
 
 const StatsSection = () => {
   return (
-    <section className="pt-12 pb-20">
+    <section className="pt-8 lg:pt-12 pb-16 lg:pb-20">
       <div className="container mx-auto px-4 xl:px-0">
         <motion.div
           variants={stagger}

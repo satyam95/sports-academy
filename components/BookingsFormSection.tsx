@@ -6,7 +6,7 @@ import { fadeUp, imageReveal, stagger, buttonHover } from "@/lib/animations";
 
 const BookingsFormSection = () => {
   return (
-    <section className="py-20">
+    <section className="py-16 lg:py-20">
       <div className="container mx-auto px-4 xl:px-0">
         <motion.div
           variants={imageReveal}
@@ -33,7 +33,7 @@ const BookingsFormSection = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            className="relative z-10 max-w-4xl xl:max-w-5xl mx-auto p-10 xl:p-14 bg-white rounded-2xl"
+            className="relative z-10 max-w-2xl lg:max-w-4xl xl:max-w-5xl mx-auto p-10 xl:p-14 bg-white rounded-2xl"
           >
             <motion.div
               variants={stagger}

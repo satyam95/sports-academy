@@ -43,7 +43,7 @@ export default function Header() {
             Tennova
           </motion.div>
           <motion.nav variants={headerItem}>
-            <ul className="flex items-center gap-14">
+            <ul className="flex items-center gap-8 lg:gap-14">
               {navItems.map((item, index) => (
                 <li key={item}>
                   <Link

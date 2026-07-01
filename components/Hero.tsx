@@ -5,14 +5,14 @@ import Image from "next/image";
 
 const Hero = () => {
   return (
-    <section className="pt-10 pb-20">
+    <section className="pt-10 pb-16 lg:pb-20">
       <div className="container mx-auto px-4 xl:px-0">
         <div className="space-y-14">
           <motion.h1
             variants={fadeUp}
             initial="hidden"
             animate="visible"
-            className="max-w-4xl mx-auto text-black-500 uppercase text-8xl leading-110 font-bold text-center"
+            className="max-w-4xl mx-auto text-black-500 uppercase text-7xl lg:text-8xl leading-110 font-bold text-center"
           >
             ACE YOUR GAME WITH Tennova
           </motion.h1>
@@ -37,7 +37,7 @@ const Hero = () => {
             >
               <motion.h2
                 variants={fadeUp}
-                className="text-white uppercase text-8xl leading-110 font-bold text-center"
+                className="text-white uppercase text-7xl lg:text-8xl leading-110 font-bold text-center"
               >
                 Game Starts Here
               </motion.h2>
@@ -45,7 +45,7 @@ const Hero = () => {
                 variants={fadeUp}
                 className="flex items-center justify-between"
               >
-                <p className="max-w-130 text-white text-base leading-160">
+                <p className="max-w-100 lg:max-w-130 text-white text-base leading-160">
                   Train with expert coaches, access world-class courts, and
                   build skills step by step, whether you’re a beginner or aiming
                   for competition.

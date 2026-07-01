@@ -13,7 +13,7 @@ import {
 
 const StorySection = () => {
   return (
-    <section className="pb-20 pt-32">
+    <section className="pt-16 lg:pt-20 pb-24 lg:pb-32">
       <div className="container mx-auto px-4 xl:px-0">
         <div className="space-y-14">
           <motion.div

@@ -54,8 +54,8 @@ export default function TestimonialSlider() {
   }, [index]);
 
   return (
-    <div className="flex items-end justify-between gap-8 xl:gap-14">
-      <div className="flex-1 overflow-hidden">
+    <div className="flex flex-col lg:flex-row items-end justify-between gap-8 xl:gap-14">
+      <div className="w-full lg:flex-1 overflow-hidden">
         <motion.div
           className="flex gap-6"
           animate={{
@@ -141,7 +141,6 @@ export default function TestimonialSlider() {
           ))}
         </motion.div>
       </div>
-
       <div className="flex items-center justify-between gap-4">
         <motion.button
           variants={buttonHover}

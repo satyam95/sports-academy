@@ -6,7 +6,7 @@ import { fadeUp, stagger } from "@/lib/animations";
 
 const TeamsSection = () => {
   return (
-    <section className="py-20">
+    <section className="py-16 lg:py-20">
       <div className="container mx-auto px-4 xl:px-0">
         <div className="space-y-14">
           <motion.div

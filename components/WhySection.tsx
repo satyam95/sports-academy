@@ -6,7 +6,7 @@ import Image from "next/image";
 
 const WhySection = () => {
   return (
-    <section className="pt-20 pb-32">
+    <section className="pt-16 lg:pt-20 pb-24 lg:pb-32">
       <div className="container mx-auto px-4 xl:px-0">
         <div className="space-y-14">
           <motion.div
@@ -14,9 +14,9 @@ const WhySection = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            className="flex items-end gap-16 xl:gap-21"
+            className="flex flex-col lg:flex-row lg:items-end gap-6 lg:gap-16 xl:gap-21"
           >
-            <div className="w-1/2">
+            <div className="lg:w-1/2">
               <div className="space-y-4">
                 <div className="flex items-center gap-4">
                   <div className="bg-primary w-2 h-2 rounded-full" />
@@ -29,7 +29,7 @@ const WhySection = () => {
                 </h2>
               </div>
             </div>
-            <div className="w-1/2">
+            <div className="lg:w-1/2">
               <p className="text-black-400 text-base leading-160 font-dm">
                 Tennis inspires discipline, boosts endurance, and creates
                 connections that shape your journey on and off the court.
@@ -41,9 +41,9 @@ const WhySection = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            className="flex items-start gap-16 xl:gap-21"
+            className="flex flex-col lg:flex-row lg:items-start gap-16 xl:gap-21"
           >
-            <div className="w-1/2">
+            <div className="lg:w-1/2">
               <div className="grid grid-cols-2 gap-8 xl:gap-10">
                 <motion.div
                   variants={imageReveal}
@@ -97,7 +97,7 @@ const WhySection = () => {
                 </div>
               </div>
             </div>
-            <div className="w-1/2">
+            <div className="lg:w-1/2">
               <motion.div variants={staggerContainer} className="space-y-8">
                 <motion.div
                   variants={fadeUp}

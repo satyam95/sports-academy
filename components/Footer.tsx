@@ -11,7 +11,7 @@ const Footer = () => {
         duration: 0.8,
         ease: [0.22, 1, 0.36, 1],
       }}
-      className="py-15"
+      className="py-10 lg:py-15"
     >
       <div className="container mx-auto px-4 xl:px-0">
         <motion.div
@@ -22,7 +22,7 @@ const Footer = () => {
             duration: 0.9,
             ease: [0.22, 1, 0.36, 1],
           }}
-          className="bg-primary p-15 pb-6 rounded-4xl"
+          className="bg-primary p-10 lg:p-15 pb-6 rounded-4xl"
         >
           <div className="pb-14 border-b-1 border-white/40">
             <div className="flex items-start justify-between">

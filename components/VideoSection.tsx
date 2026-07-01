@@ -21,7 +21,7 @@ const VideoSection = () => {
           transition={{
             duration: 0.4,
           }}
-          className="group relative overflow-hidden w-full h-141 rounded-3xl"
+          className="group relative overflow-hidden w-full h-120 lg:h-141 rounded-3xl"
         >
           <Image
             src="/images/video_cover.jpg"

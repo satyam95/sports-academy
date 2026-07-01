@@ -6,7 +6,7 @@ import { fadeUp, imageReveal, stagger, buttonHover } from "@/lib/animations";
 
 const CTASection = () => {
   return (
-    <section className="py-20">
+    <section className="py-16 lg:py-20">
       <div className="container mx-auto px-4 xl:px-0">
         <motion.div
           variants={imageReveal}
@@ -30,7 +30,7 @@ const CTASection = () => {
             className="relative z-10 space-y-14"
           >
             <motion.div variants={fadeUp} className="space-y-4">
-              <h2 className="max-w-228 mx-auto text-center text-white text-8xl font-bold leading-110">
+              <h2 className="max-w-228 mx-auto text-center text-white text-6xl lg:text-8xl font-bold leading-110">
                 TAKE THE FIRST STEP TODAY
               </h2>
               <p className="max-w-176 mx-auto text-center text-white text-base leading-160 font-dm">

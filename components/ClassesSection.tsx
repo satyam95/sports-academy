@@ -7,17 +7,17 @@ import ProgramsAccordion from "./ProgramsAccordion";
 
 const ClassesSection = () => {
   return (
-    <section className="py-20">
+    <section className="py-16 lg:py-20">
       <div className="container mx-auto px-4 xl:px-0">
         <motion.div
           variants={stagger}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
-          className="w-full flex justify-between gap-10 xl:gap-15"
+          className="w-full flex flex-col lg:flex-row justify-between gap-10 xl:gap-15"
         >
-          <div className="w-[40%]">
-            <div className="h-full flex flex-col gap-10 justify-between">
+          <div className="lg:w-[40%]">
+            <div className="h-full flex flex-col lg:gap-10 justify-between">
               <motion.div variants={fadeUp} className="flex flex-col gap-4">
                 <div className="flex items-center gap-4">
                   <div className="bg-primary w-2 h-2 rounded-full" />
@@ -35,7 +35,7 @@ const ClassesSection = () => {
               </motion.div>
               <motion.div
                 variants={imageReveal}
-                className="group w-full h-60 rounded-3xl relative overflow-hidden"
+                className="group w-full lg:h-60 rounded-3xl relative overflow-hidden"
               >
                 <Image
                   src="/images/classes_main.jpg"
@@ -47,7 +47,7 @@ const ClassesSection = () => {
               </motion.div>
             </div>
           </div>
-          <div className="w-[60%]">
+          <div className="lg:w-[60%]">
             <motion.div variants={fadeUp}>
               <ProgramsAccordion />
             </motion.div>
