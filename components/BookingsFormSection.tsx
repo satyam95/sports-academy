@@ -6,7 +6,7 @@ import { fadeUp, imageReveal, stagger, buttonHover } from "@/lib/animations";
 
 const BookingsFormSection = () => {
   return (
-    <section className="py-16 lg:py-20">
+    <section className="py-10 md:py-16 lg:py-20">
       <div className="container mx-auto px-4 xl:px-0">
         <motion.div
           variants={imageReveal}
@@ -19,7 +19,7 @@ const BookingsFormSection = () => {
           transition={{
             duration: 0.4,
           }}
-          className="group rounded-3xl relative overflow-hidden py-12 xl:py-20"
+          className="group rounded-3xl relative overflow-hidden py-8 md:py-12 xl:py-20"
         >
           <Image
             src="/images/bg_form.jpg"
@@ -33,27 +33,27 @@ const BookingsFormSection = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            className="relative z-10 max-w-2xl lg:max-w-4xl xl:max-w-5xl mx-auto p-10 xl:p-14 bg-white rounded-2xl"
+            className="relative z-10 max-w-[300px] md:max-w-2xl lg:max-w-4xl xl:max-w-5xl mx-auto p-6 md:p-10 xl:p-14 bg-white rounded-2xl"
           >
             <motion.div
               variants={stagger}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
-              className="space-y-14"
+              className="space-y-8 md:space-y-14"
             >
               <motion.div variants={fadeUp} className="space-y-4">
-                <h2 className="text-black text-6xl font-bold leading-110 text-center">
+                <h2 className="text-black text-[32px] md:text-6xl font-bold leading-110 text-center">
                   BOOK YOUR FIRST LESSON
                 </h2>
-                <p className="text-black-400 leading-160 text-base font-dm text-center">
+                <p className="text-black-400 leading-160 text-sm md:text-base font-dm text-center">
                   Reserve your spot today and start swinging with confidence.
                 </p>
               </motion.div>
               <div className="space-y-10">
                 <motion.div
                   variants={stagger}
-                  className="grid grid-cols-2 gap-6"
+                  className="grid grid-cols-1 md:grid-cols-2 gap-6"
                 >
                   <motion.div
                     variants={fadeUp}
@@ -63,7 +63,7 @@ const BookingsFormSection = () => {
                     transition={{
                       duration: 0.2,
                     }}
-                    className="bg-primary-400 p-6 rounded-sm"
+                    className="bg-primary-400 p-4 md:p-6 rounded-sm"
                   >
                     <input
                       placeholder="First Name"
@@ -78,7 +78,7 @@ const BookingsFormSection = () => {
                     transition={{
                       duration: 0.2,
                     }}
-                    className="bg-primary-400 p-6 rounded-sm"
+                    className="bg-primary-400 p-4 md:p-6 rounded-sm"
                   >
                     <input
                       placeholder="Last Name"
@@ -93,7 +93,7 @@ const BookingsFormSection = () => {
                     transition={{
                       duration: 0.2,
                     }}
-                    className="bg-primary-400 p-6 rounded-sm"
+                    className="bg-primary-400 p-4 md:p-6 rounded-sm"
                   >
                     <input
                       placeholder="Email"
@@ -108,7 +108,7 @@ const BookingsFormSection = () => {
                     transition={{
                       duration: 0.2,
                     }}
-                    className="bg-primary-400 p-6 rounded-sm"
+                    className="bg-primary-400 p-4 md:p-6 rounded-sm"
                   >
                     <input
                       placeholder="Phone"
@@ -123,7 +123,7 @@ const BookingsFormSection = () => {
                     transition={{
                       duration: 0.2,
                     }}
-                    className="bg-primary-400 p-6 rounded-sm"
+                    className="bg-primary-400 p-4 md:p-6 rounded-sm"
                   >
                     <select
                       name="Select Class"
@@ -143,7 +143,7 @@ const BookingsFormSection = () => {
                     transition={{
                       duration: 0.2,
                     }}
-                    className="bg-primary-400 p-6 rounded-sm"
+                    className="bg-primary-400 p-4 md:p-6 rounded-sm"
                   >
                     <div className="flex items-center justify-between gap-4">
                       <input
