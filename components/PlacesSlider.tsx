@@ -11,7 +11,7 @@ export default function PlacesSlider() {
   const place = places[index];
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+    <div className="hidden md:grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
       <AnimatePresence mode="wait" custom={direction}>
         <motion.div
           key={index}
