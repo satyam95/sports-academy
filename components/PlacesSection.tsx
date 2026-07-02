@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { fadeUp, stagger } from "@/lib/animations";
 
 import PlacesSlider from "./PlacesSlider";
+import MobilePlacesSlider from "./MobilePlacesSlider";
 
 const PlacesSection = () => {
   return (
@@ -44,8 +45,18 @@ const PlacesSection = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
+            className="hidden md:block"
           >
             <PlacesSlider />
+          </motion.div>
+          <motion.div
+            variants={fadeUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+            className="md:hidden"
+          >
+            <MobilePlacesSlider />
           </motion.div>
         </div>
       </div>
