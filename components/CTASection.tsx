@@ -6,14 +6,14 @@ import { fadeUp, imageReveal, stagger, buttonHover } from "@/lib/animations";
 
 const CTASection = () => {
   return (
-    <section className="py-16 lg:py-20">
+    <section className="py-10 md:py-16 lg:py-20">
       <div className="container mx-auto px-4 xl:px-0">
         <motion.div
           variants={imageReveal}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
-          className="group py-20 w-full relative overflow-hidden rounded-3xl"
+          className="group py-14 md:py-20 w-full relative overflow-hidden rounded-3xl"
         >
           <Image
             src="/images/bg_cta.jpg"
@@ -29,11 +29,11 @@ const CTASection = () => {
             viewport={{ once: true, amount: 0.25 }}
             className="relative z-10 space-y-14"
           >
-            <motion.div variants={fadeUp} className="space-y-4">
-              <h2 className="max-w-228 mx-auto text-center text-white text-6xl lg:text-8xl font-bold leading-110">
+            <motion.div variants={fadeUp} className="space-y-4 px-4 md:px-0">
+              <h2 className="max-w-228 mx-auto text-center text-white text-[32px] md:text-6xl lg:text-8xl font-bold leading-110">
                 TAKE THE FIRST STEP TODAY
               </h2>
-              <p className="max-w-176 mx-auto text-center text-white text-base leading-160 font-dm">
+              <p className="max-w-176 mx-auto text-center text-white text-sm md:text-base leading-160 font-dm">
                 Train with expert coaches, access world-class courts, and build
                 skills step by step, whether you’re a beginner or aiming for
                 competition.
@@ -45,7 +45,7 @@ const CTASection = () => {
                 initial="rest"
                 whileHover="hover"
                 whileTap="tap"
-                className="font-dm text-black leading-160 text-lg flex items-center gap-4 p-2 pl-8 bg-white rounded-full cursor-pointer"
+                className="font-dm text-black leading-160 text-base md:text-lg flex items-center gap-4 p-2 pl-6 md:pl-8 bg-white rounded-full cursor-pointer"
               >
                 Get Started Now
                 <motion.div
