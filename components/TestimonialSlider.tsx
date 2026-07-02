@@ -3,11 +3,40 @@
 import { motion } from "framer-motion";
 import { buttonHover, cardHover } from "@/lib/animations";
 import Image from "next/image";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { testimonials } from "@/data";
 
 export default function TestimonialSlider() {
-  const visibleCards = 3;
+  const [isMobile, setIsMobile] = useState(false);
+  const sliderRef = useRef<HTMLDivElement>(null);
+  const [cardWidth, setCardWidth] = useState(0);
+
+  useEffect(() => {
+    const checkScreen = () => setIsMobile(window.innerWidth < 768);
+
+    checkScreen();
+    window.addEventListener("resize", checkScreen);
+
+    return () => window.removeEventListener("resize", checkScreen);
+  }, []);
+
+  useEffect(() => {
+    const update = () => {
+      if (!sliderRef.current) return;
+
+      const firstCard = sliderRef.current.children[0] as HTMLElement;
+      if (firstCard) {
+        setCardWidth(firstCard.offsetWidth);
+      }
+    };
+
+    update();
+
+    window.addEventListener("resize", update);
+    return () => window.removeEventListener("resize", update);
+  }, [isMobile]);
+
+  const visibleCards = isMobile ? 1 : 3;
 
   const slides = [...testimonials, ...testimonials.slice(0, visibleCards)];
 
@@ -53,13 +82,18 @@ export default function TestimonialSlider() {
     }
   }, [index]);
 
+  useEffect(() => {
+    setIndex(0);
+  }, [isMobile]);
+
   return (
-    <div className="flex flex-col lg:flex-row items-end justify-between gap-8 xl:gap-14">
+    <div className="flex flex-col lg:flex-row items-center md:items-end justify-between gap-8 xl:gap-14">
       <div className="w-full lg:flex-1 overflow-hidden">
         <motion.div
+          ref={sliderRef}
           className="flex gap-6"
           animate={{
-            x: `-${index * 33.95}%`,
+            x: -(index * (cardWidth + 24)),
           }}
           transition={
             transition
@@ -78,7 +112,15 @@ export default function TestimonialSlider() {
               variants={cardHover}
               initial="rest"
               whileHover="hover"
-              className="min-w-[calc((100%-48px)/3)] flex-1 bg-primary-400 rounded-2xl py-8 px-6"
+              className="
+  flex-none
+  basis-full
+  md:basis-[calc((100%-48px)/3)]
+  bg-primary-400
+  rounded-2xl
+  py-8
+  px-6
+"
             >
               <div className="space-y-20">
                 <div className="flex items-start justify-between">
