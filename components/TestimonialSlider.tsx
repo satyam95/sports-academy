@@ -112,15 +112,7 @@ export default function TestimonialSlider() {
               variants={cardHover}
               initial="rest"
               whileHover="hover"
-              className="
-  flex-none
-  basis-full
-  md:basis-[calc((100%-48px)/3)]
-  bg-primary-400
-  rounded-2xl
-  py-8
-  px-6
-"
+              className="flex-none basis-full md:basis-[calc((100%-48px)/3)] bg-primary-400 rounded-2xl py-8 px-6"
             >
               <div className="space-y-20">
                 <div className="flex items-start justify-between">
